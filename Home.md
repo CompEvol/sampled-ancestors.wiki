@@ -12,7 +12,7 @@ Suppose the process starts at time 0, ends at time 4, and there are two rate shi
 In this case, there is no need to specify reverseTimeArrays input which is false by default.  -->
 
 In the above, only one parameter changes through time. If other parameters change through time then you need to specify shift times for each parameter even if for some parameters the times are equal. Make sure you set each entry of the reverseTimeArrays input to true or false. 
-<-- In the case when all the parameters shift at the same times you can use intervalTimes input. 
+<!-- In the case when all the parameters shift at the same times you can use intervalTimes input. 
 
     <parameter name="intervalTimes" id="allTimes" value="1. 1.5 0."/>
 
